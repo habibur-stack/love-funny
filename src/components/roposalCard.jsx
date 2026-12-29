@@ -12,7 +12,7 @@ export default function ProposalCard() {
 
   const messages = [
     {
-      title: "Hi 😊",
+      title: "Hi Sanzuuuuu😊",
       text: "কেমন আছো?",
       button: "ভালো আছি ❤️",
     },
